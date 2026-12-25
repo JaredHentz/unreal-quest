@@ -1,0 +1,22 @@
+# Wizard Spires • Vista 03
+
+[Final comparison](Vista-03.jpg) · [First pass](Vista-03-shape.jpg). Two built-in imagegen edits per style. For each first pass the inputs in order were the matching [Vista 01](Vista-01.md) wide view, original EQ south elevation (south.png, c75fcd8b-050c-4f80-ab98-d6b7ca9d9f1c) and [EQII Greater Faydark](../../../../Documentation/ArtDirection/EQII-Spires.md) (Ulteran_Spire_GF.png). Each second pass used only its corresponding first pass. No style approved.
+
+- A Grounded high fantasy · [source](A_GroundedHighFantasy/Vista-01.png) · [first pass](A_GroundedHighFantasy/Vista-03-shape.png) · [final study](A_GroundedHighFantasy/Vista-03.png)
+- B Stylized high fantasy · [source](B_StylizedHighFantasy/Vista-01.png) · [first pass](B_StylizedHighFantasy/Vista-03-shape.png) · [final study](B_StylizedHighFantasy/Vista-03.png)
+- C Stylized realism · [source](C_StylizedRealism/Vista-01.png) · [first pass](C_StylizedRealism/Vista-03-shape.png) · [final study](C_StylizedRealism/Vista-03.png)
+- D Mythic fantasy · [source](D_MythicFantasy/Vista-01.png) · [first pass](D_MythicFantasy/Vista-03-shape.png) · [final study](D_MythicFantasy/Vista-03.png)
+- E Classical storybook · [source](E_ClassicalStorybook/Vista-01.png) · [first pass](E_ClassicalStorybook/Vista-03-shape.png) · [final study](E_ClassicalStorybook/Vista-03.png)
+- F Faithful modernization · [source](F_FaithfulModernization/Vista-01.png) · [first pass](F_FaithfulModernization/Vista-03-shape.png) · [final study](F_FaithfulModernization/Vista-03.png)
+
+## Shape prompt
+
+Edit image 1, the wide painted forest scene. Output a single full-bleed 16:9 landscape in exactly its same rendering style, lighting, color and framing. Redesign the FOUR stone shafts using two complementary references. Image 2 is original EQ, authoritative for scale, spacing and placement ONLY. Image 3 is EQII Greater Faydark, authoritative for the SHAPE and sweep of the stone ONLY. Do not adopt its camera, darkness, terrain or occlusion.
+Keep the original four separate monumental spires with precisely the foot centers, overall height, span and arrangement seen in images 1 and 2. Maintain the pair nearer and pair farther, open center, all four bases to all four separate tips visible, with small gaps of forest between tips. Preserve the giant scale: the lone little ivory traveler beside the left base should stand only about 1/35 the height of a spire, barely a fleck. 
+Most important change: sculpt these as FOUR massive inward-curving architectural stone blades with broad FLAT fronts and distinct narrow flat side faces like the leftmost stone of image 3. The rectangular section is unmistakable from base to tip. A clean continuous fine bevel runs along each edge separating the light face from the shadowed face. Keep the broad foot bearing the large dark incised angular glyph and bar. Above that, flow upward in a graceful taper, the lean increasing progressively and curling inward most strongly in the last third, with a short angled rectangular cut across each narrow end as in image 3. Make the long edges smooth continuous arcs with no polygonal elbows or segmented joints. The inner two blades seen more frontally have gentler apparent curvature. Think smoothly bent slabs of pale weathered stone, never tubular, cylindrical, conical, round or tusk-shaped. No pointed horns, no joined arch, no new ornaments, no glow. Keep the exact forest, path, tree scale, and atmosphere of image 1. No labels or UI.
+
+## Scale prompt
+
+Precise scale correction to this landscape. Shrink the single person at the left spire to ONE THIRD their current height. Remove the current figure and replace it with a minuscule distant cream-colored human speck about 15 pixels tall on the grass by that same foot. The person should be almost invisible. The stone spires are skyscraper scale. Bring the two outside bases slightly closer to the center so the whole formation is about 10 percent narrower at ground level, outer feet just overlapping the rear pair in projection. Preserve the full height, exactly four curving rectangular stone blades, their separate tips, flat faces and angular markings. Keep the whole rest of the image identical including forest, art style, lighting, camera and framing. No cropping or text.
+
+The character ratio and width adjustment were visual estimates. These studies do not establish world coordinates or dimensions.
