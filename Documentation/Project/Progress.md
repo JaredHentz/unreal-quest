@@ -4,6 +4,10 @@
 
 Configured Git LFS for PNG and JPG files under ConceptArt. The first 36 images total about 84.4 MiB and each is under 4 MiB. Checked [GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage). Remaining account storage is unverified. Reference media and the live Art Library database stay local.
 
+### Real forest references
+
+Compared [eight photographs from four settings](../ArtDirection/ForestPhotographs.md) in two local sheets. Checked compositions and Commons credit metadata. The proposed mix of forest features remains open for discussion. No Unreal assets acquired.
+
 ### Editor and learning goals
 
 Verified the UE 5.9.0 build metadata and editor executable. User installed 5.9 and wants hands-on practice with concise guidance. [Forest test notes](../ArtDirection/ForestTest.md) record the proposed target and deferred tree selection. No assets downloaded, MCP connection tested or project created.
