@@ -1,0 +1,18 @@
+# Unreal generated files
+/Game/**/Intermediate/
+/Game/**/Saved/
+/Game/**/DerivedDataCache/
+/Game/Binaries/
+/Game/.vs/
+/Game/*.sln
+# Keep third-party reference material local by default
+/References/**
+!/References/**/
+!/References/**/.gitkeep
+!/References/README.md
+/Research/References/
+/ConceptArt/Library/
+/Tools/ArtLibrary/node_modules/
+/Tools/ArtLibrary/data/
+/Tools/ArtLibrary/cache/
+/Tools/ArtLibrary/dist/
