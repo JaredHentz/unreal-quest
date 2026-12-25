@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+    "kind": "reference",
+    "hash": "8619bc778d8950c177904f713b7f06247596facb150344245c0eda5dfb718fa5",
+    "path": "References/Library/8619bc778d8950c177904f713b7f06247596facb150344245c0eda5dfb718fa5.jpeg",
+    "original": "20261221082844_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 325439,
+    "created": "2026-12-21T23:01:25.023Z",
+    "updated": "2026-12-22T17:38:33.832Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Spires beyond a wooded ridge",
+      "notes": "User capture 20261221082844_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 2
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 5
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 13
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 14
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 16
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 20
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 34
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 54
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 55
+    },
+    {
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "term": 56
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 23,
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "details": {
+        "origin": "Personal capture - 20261221082844_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Spires beyond a wooded ridge",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 44,
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.027Z",
+      "value": "keep",
+      "reason": "Useful for the first glimpse through trees at night. The ridge hides the footprint.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 133,
+      "asset": "1ac3dd18-807f-4435-a08d-dc38d4b88ced",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:33.832Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

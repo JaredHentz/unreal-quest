@@ -1,0 +1,115 @@
+{
+  "asset": {
+    "id": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+    "kind": "reference",
+    "hash": "ad015e3c69807ba799b5dde6bb80d43437892604b5607850e2a95b0071738994",
+    "path": "References/Library/ad015e3c69807ba799b5dde6bb80d43437892604b5607850e2a95b0071738994.png",
+    "original": "DtCOFEq.png",
+    "width": 1378,
+    "height": 815,
+    "bytes": 729955,
+    "created": "2026-12-20T16:11:30.327Z",
+    "updated": "2026-12-20T17:55:34.422Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Inside the spires · Base details and character scale",
+      "description": "A lit figure stands in the clearing between massive angular bases. The principal faces show inset lines and diagonal panel boundaries.",
+      "notes": "Classic-compatible server screenshot. Not verified as a 1999 retail capture."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 2
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 5
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 12
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 13
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 14
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 15
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 16
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 17
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 20
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 28
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 29
+    },
+    {
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "term": 30
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 5,
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "details": {
+        "origin": "https://talking-time.net/index.php?threads/absolutely-your-grandfathers-mmo-lets-play-classic-everquest.928/page-3#post-45095",
+        "url": "https://i.imgur.com/DtCOFEq.png",
+        "sourceType": "In-game screenshot",
+        "creator": "Cyrael",
+        "client": "EverQuest · Project 1999 Green (series context)",
+        "location": "Greater Faydark · Wizard Spires · Faydwer",
+        "view": "Across the clearing between the bases. Compass bearing unknown.",
+        "rights": "Unknown. Third-party reference only. No redistribution clearance.",
+        "attribution": "Cyrael, Talking Time, post 45095, published 2021-02-04. Capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 4,
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:11:30.333Z",
+      "value": "keep",
+      "reason": "The character and nearby tree give strong relative scale cues. Multiple bases show the facet transitions and angular grooves. Night lighting limits color accuracy and the tops are cropped.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 35,
+      "asset": "bc45f0ab-eed8-4611-9ef0-f8d002ccf94f",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:34.422Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

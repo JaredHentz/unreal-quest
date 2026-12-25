@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+    "kind": "reference",
+    "hash": "974d81b53173c18b84acb00085e2b479895a55e9248654889163f9435fd4ae02",
+    "path": "References/Library/974d81b53173c18b84acb00085e2b479895a55e9248654889163f9435fd4ae02.jpeg",
+    "original": "20261221130811_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 551485,
+    "created": "2026-12-21T23:01:25.195Z",
+    "updated": "2026-12-22T17:38:16.371Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Front corner and flanking spires",
+      "notes": "User capture 20261221130811_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 2
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 13
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 14
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 16
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 29
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 33
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 54
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 55
+    },
+    {
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "term": 63
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 30,
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "details": {
+        "origin": "Personal capture - 20261221130811_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Front corner and flanking spires",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 51,
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.199Z",
+      "value": "keep",
+      "reason": "The central corner shows how the markings wrap onto adjacent faces and how the taper changes above the glyph band.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 126,
+      "asset": "9b883e6d-6c32-4dcb-91f6-c2b7322602c6",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:16.371Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

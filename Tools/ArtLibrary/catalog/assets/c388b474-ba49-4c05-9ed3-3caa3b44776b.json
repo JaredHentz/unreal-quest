@@ -1,0 +1,109 @@
+{
+  "asset": {
+    "id": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+    "kind": "reference",
+    "hash": "28c347e127c616416c41a76b66c14219197460f94d7e743aff593834bce7d60e",
+    "path": "References/Library/28c347e127c616416c41a76b66c14219197460f94d7e743aff593834bce7d60e.jpeg",
+    "original": "20261221131500_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 608449,
+    "created": "2026-12-21T23:01:25.975Z",
+    "updated": "2026-12-22T17:37:08.664Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Forest trail around a rise",
+      "notes": "User capture 20261221131500_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 5
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 7
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 8
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 14
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 16
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 24
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 33
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 54
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 55
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 72
+    },
+    {
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "term": 84
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 60,
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "details": {
+        "origin": "Personal capture - 20261221131500_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Forest trail around a rise",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 81,
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.979Z",
+      "value": "keep",
+      "reason": "Unobstructed trail shows worn edges, changes in grade, varied trunk spacing and fog depth without characters.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 96,
+      "asset": "c388b474-ba49-4c05-9ed3-3caa3b44776b",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:08.664Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

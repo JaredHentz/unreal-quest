@@ -1,0 +1,97 @@
+{
+  "asset": {
+    "id": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+    "kind": "reference",
+    "hash": "10139efbbe719f13904f943af8cad25a2256de5fe0be42695737de7f350defa1",
+    "path": "References/Library/10139efbbe719f13904f943af8cad25a2256de5fe0be42695737de7f350defa1.jpeg",
+    "original": "20261221131605_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 348209,
+    "created": "2026-12-21T23:01:26.144Z",
+    "updated": "2026-12-22T17:36:35.197Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Central upright above the tunnel",
+      "notes": "User capture 20261221131605_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 11
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 14
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 16
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 33
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 54
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 55
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 86
+    },
+    {
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "term": 87
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 66,
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "details": {
+        "origin": "Personal capture - 20261221131605_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Central upright above the tunnel",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 87,
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:26.147Z",
+      "value": "keep",
+      "reason": "Useful for the taper and surface of the central post against the hillside. Both its tip and base are cropped.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 90,
+      "asset": "cd0b04a4-901c-4e36-8cd1-9a96dc4b1ab8",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:36:35.197Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

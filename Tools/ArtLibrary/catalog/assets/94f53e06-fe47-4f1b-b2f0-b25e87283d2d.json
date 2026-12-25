@@ -1,0 +1,111 @@
+{
+  "asset": {
+    "id": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+    "kind": "reference",
+    "hash": "846b5b9975fd14e6783c53a4c56d5e9a6e19eeb72a1f6442fc177f4f02b3c671",
+    "path": "References/Library/846b5b9975fd14e6783c53a4c56d5e9a6e19eeb72a1f6442fc177f4f02b3c671.png",
+    "original": "Ti4mjoL.png",
+    "width": 1362,
+    "height": 921,
+    "bytes": 470781,
+    "created": "2026-12-20T16:11:30.220Z",
+    "updated": "2026-12-20T17:55:41.508Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Night approach · Looking up the spires",
+      "description": "Near-facing stonework rises above a tree, with faint angular detailing at the foot. A strip of interface remains at right.",
+      "notes": "Classic-compatible server screenshot. Not verified as a 1999 retail capture."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 2
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 5
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 12
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 13
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 14
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 15
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 16
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 17
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 18
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 19
+    },
+    {
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "term": 20
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 1,
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "details": {
+        "origin": "https://talking-time.net/index.php?threads/absolutely-your-grandfathers-mmo-lets-play-classic-everquest.928/page-3#post-45095",
+        "url": "https://i.imgur.com/Ti4mjoL.png",
+        "sourceType": "In-game screenshot",
+        "creator": "Cyrael",
+        "client": "EverQuest · Project 1999 Green (series context)",
+        "location": "Greater Faydark · Wizard Spires · Faydwer",
+        "view": "Looking upward beside a tree on sloping ground. Compass bearing unknown.",
+        "rights": "Unknown. Third-party reference only. No redistribution clearance.",
+        "attribution": "Cyrael, Talking Time, post 45095, published 2021-02-04. Capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:11:30.228Z",
+      "value": "keep",
+      "reason": "Rare low-angle view of the taper against trees. Deep shadow loses the upper outline and surface detail. Use for atmosphere and perceived height only.",
+      "score": 2,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 38,
+      "asset": "94f53e06-fe47-4f1b-b2f0-b25e87283d2d",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:41.508Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

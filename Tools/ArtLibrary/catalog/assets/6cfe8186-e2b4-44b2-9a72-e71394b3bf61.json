@@ -1,0 +1,109 @@
+{
+  "asset": {
+    "id": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+    "kind": "reference",
+    "hash": "26411ace06f8e84c6f65a0db0b947996c968a9b9473981e761395cb4f8b2d2d9",
+    "path": "References/Library/26411ace06f8e84c6f65a0db0b947996c968a9b9473981e761395cb4f8b2d2d9.jpeg",
+    "original": "20261221130738_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 502490,
+    "created": "2026-12-21T23:01:25.143Z",
+    "updated": "2026-12-22T17:38:18.088Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Winding trail through the spires",
+      "notes": "User capture 20261221130738_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 2
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 5
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 8
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 13
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 14
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 16
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 24
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 33
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 54
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 55
+    },
+    {
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "term": 62
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 28,
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "details": {
+        "origin": "Personal capture - 20261221130738_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Winding trail through the spires",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 49,
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.148Z",
+      "value": "keep",
+      "reason": "The trail, figure and tree trunks give readable spacing and pedestrian scale between the massive feet.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 128,
+      "asset": "6cfe8186-e2b4-44b2-9a72-e71394b3bf61",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:18.088Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

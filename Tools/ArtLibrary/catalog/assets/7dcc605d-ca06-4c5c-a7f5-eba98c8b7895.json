@@ -1,0 +1,119 @@
+{
+  "asset": {
+    "id": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+    "kind": "reference",
+    "hash": "a20fb81e817a8bd7374c1e27f8853bc0f468a7bee770254b9d312b9714e89ab1",
+    "path": "References/Library/a20fb81e817a8bd7374c1e27f8853bc0f468a7bee770254b9d312b9714e89ab1.png",
+    "original": "east.png",
+    "width": 2400,
+    "height": 1920,
+    "bytes": 3900796,
+    "created": "2026-12-20T17:26:12.816Z",
+    "updated": "2026-12-20T17:55:57.778Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Wizard Spires - From east looking west",
+      "description": "From east looking west. Complete isolated formation including below-grade geometry.",
+      "notes": "Local still renderer. FPILLAR at /loc -2025.10, -442.84, -5.17. Orthographic width 380 zone units. Original geometry and textures, viewer lighting, no foliage, fog or UI. Not live gameplay. See project progress for capture settings."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 2
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 13
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 14
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 42
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 43
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 44
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 45
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 47
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 48
+    },
+    {
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "term": 49
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 17,
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "details": {
+        "origin": "Local Steam installation, gfaydark.s3d and gfaydark_obj.s3d",
+        "url": "https://store.steampowered.com/app/205710/EverQuest/",
+        "sourceType": "Zone viewer still",
+        "creator": "EverQuest / local viewer capture",
+        "client": "EverQuest F2P (Steam), S3D zone data",
+        "location": "Greater Faydark / Wizard Spires",
+        "view": "From east looking west",
+        "rights": "Unknown. Local reference only. No redistribution clearance.",
+        "attribution": "EverQuest. Steam link identifies the client. Original release version unverified."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 26,
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T17:26:12.822Z",
+      "value": "keep",
+      "reason": "Clear eastern profile and change in taper above the glyphs. Overlapping feet limit depth cues.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 33,
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:29.093Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    },
+    {
+      "id": 40,
+      "asset": "7dcc605d-ca06-4c5c-a7f5-eba98c8b7895",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:57.778Z",
+      "value": "rejected",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "asset": {
+    "id": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+    "kind": "reference",
+    "hash": "185cfc60b1b1db477f565851cc2a37210e23342319f7457d125268647f5c67dc",
+    "path": "References/Library/185cfc60b1b1db477f565851cc2a37210e23342319f7457d125268647f5c67dc.png",
+    "original": "Ypy5ci6UCK8-g227-71.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 514569,
+    "created": "2026-12-20T16:23:03.080Z",
+    "updated": "2026-12-20T16:28:12.070Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Corner close-up and angular face borders",
+      "description": "Facing the corner between two adjacent lower faces. Project 1999 gameplay at approximately 3:47.71.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 2
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 13
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 14
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 16
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 17
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 28
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 29
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 30
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 31
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 32
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 33
+    },
+    {
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "term": 41
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 15,
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 3:47.71 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=227s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "Facing the corner between two adjacent lower faces. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 14,
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:03.084Z",
+      "value": "keep",
+      "reason": "Best close view of the angular bands crossing two planes, the foot edge and the sloping ground. Use the visible lines as surface reference. Their physical depth is uncertain.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 15,
+      "asset": "27adc7c4-3b9b-40e4-acb9-1afa86e58103",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:12.070Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

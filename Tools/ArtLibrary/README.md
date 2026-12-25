@@ -41,6 +41,22 @@ console.log(await response.json())
 - POST /api/assets/{id}/reviews accepts JSON such as `{"reviewer":"model-name","recommendation":"keep","score":4,"rationale":"Clear base detail"}`. Use `flag` without a score for removal candidates. Optional targetStyle records the intended direction.
 - PATCH /api/assets/{id} accepts changed metadata fields. PATCH /api/assets/bulk accepts `{"ids":["uuid"],"changes":{"tags":["stone"],"tagsMode":"add"}}`. API relationship edits default to replacement. Use explicit modes.
 
+## Private catalog
+
+On a new computer, install Git LFS, Node.js 24 and pnpm 11. Run `git lfs install`, clone the private repository and run `git lfs pull` from the checkout. Launch **Start-ArtLibrary.cmd**. With no local database, the app verifies the catalog and originals, restores SQLite and rebuilds search before serving requests. Thumbnails regenerate on demand. Missing or damaged originals stop restoration. Correct the files and retry.
+
+From `Tools/ArtLibrary`, use these commands with dependencies installed.
+
+| Command | Purpose |
+| --- | --- |
+| `pnpm catalog export` | Same as **Settings → Export catalog**. Write changed JSON files after reviewing or importing assets. |
+| `pnpm catalog verify` | Compare the catalog to local SQLite and check SHA-256 hashes of all unpurged originals. |
+| `pnpm catalog restore` | Restore explicitly before first launch. Requires an absent database and no SQLite sidecars. |
+
+Export before committing. Review the catalog diff for personal information, check the managed paths in the asset records and commit the catalog and corresponding LFS files together. Keep incoming copies, caches, backups and SQLite local. A purge does not remove historical versions from Git. Keep the repository private.
+
+Pulling a changed catalog never merges it into an existing database. Before switching machines, export and commit your changes. If local and incoming edits diverge, preserve a Full ZIP and reconcile them before exporting again. For recovery, use a fresh checkout to protect the current library.
+
 ## Backup and recovery
 
 Daily SQLite snapshots run at startup and at UTC day changes while running. The latest 14 daily snapshots and all manual snapshots live in data/backups. Database backups contain metadata only. Use Full ZIP to include the originals and a database snapshot, and keep a separate copy off the machine. Avoid changing the library during a full export. JSON is for inspection and external tools.

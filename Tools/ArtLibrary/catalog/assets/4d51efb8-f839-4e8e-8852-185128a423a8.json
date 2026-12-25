@@ -1,0 +1,106 @@
+{
+  "asset": {
+    "id": "4d51efb8-f839-4e8e-8852-185128a423a8",
+    "kind": "reference",
+    "hash": "c87062ac580a5b692505ae41d7bbc3d414f9d7281f10c7216ba2b2edad9c66b8",
+    "path": "References/Library/c87062ac580a5b692505ae41d7bbc3d414f9d7281f10c7216ba2b2edad9c66b8.png",
+    "original": "gfaydark-spires-yaqds.png",
+    "width": 1680,
+    "height": 1260,
+    "bytes": 85973,
+    "created": "2026-12-20T16:11:30.291Z",
+    "updated": "2026-12-20T17:55:38.503Z",
+    "meta": {
+      "authenticity": "Unknown",
+      "title": "Overhead detail · Four footprints and road",
+      "description": "The map shows four rotated outlines astride a bend in the road. Gray grid spacing is 100 map units. The thin horizontal red line belongs to the map grid.",
+      "notes": "Supporting map only. Not a screenshot."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 2
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 8
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 12
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 13
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 14
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 21
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 24
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 25
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 26
+    },
+    {
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "term": 27
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 4,
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "details": {
+        "origin": "YAQDS Greater Faydark zone viewer · SVG map linework",
+        "url": "https://yaqds.cc/zone/viewer/viewer.php?zone=gfaydark&",
+        "sourceType": "Community zone map",
+        "client": "EverQuest (classic zone map)",
+        "location": "Greater Faydark · Wizard Spires · Faydwer",
+        "view": "North up",
+        "rights": "Unknown. Third-party reference only. No redistribution clearance.",
+        "attribution": "YAQDS zone viewer. Local raster of line layer on white, SVG viewBox 180 1820 560 420, 3x. No geometry added."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 3,
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:11:30.295Z",
+      "value": "keep",
+      "reason": "Best plan reference in this set for the relative spacing, rotation and road bend. Community cartography is approximate. Verify dimensions against an elevated in-game capture.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 36,
+      "asset": "4d51efb8-f839-4e8e-8852-185128a423a8",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:38.503Z",
+      "value": "rejected",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

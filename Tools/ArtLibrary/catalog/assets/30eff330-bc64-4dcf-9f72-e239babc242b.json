@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "30eff330-bc64-4dcf-9f72-e239babc242b",
+    "kind": "reference",
+    "hash": "04ef3fafb53e3dbd0bab693f1866547263fbe4e2cf2fa309b2f015c5c9e1e476",
+    "path": "References/Library/04ef3fafb53e3dbd0bab693f1866547263fbe4e2cf2fa309b2f015c5c9e1e476.jpeg",
+    "original": "20261221082931_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 227141,
+    "created": "2026-12-21T23:01:25.067Z",
+    "updated": "2026-12-22T17:38:30.281Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Dark hillside above the spires",
+      "notes": "User capture 20261221082931_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 2
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 5
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 13
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 14
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 16
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 34
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 54
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 55
+    },
+    {
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "term": 56
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 25,
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "details": {
+        "origin": "Personal capture - 20261221082931_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Dark hillside above the spires",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 46,
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.071Z",
+      "value": "flag",
+      "reason": "Most of the shafts merge into the sky and trees. The slope conceals the bases and the brighter night views cover the approach more clearly.",
+      "score": null,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 131,
+      "asset": "30eff330-bc64-4dcf-9f72-e239babc242b",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:30.281Z",
+      "value": "rejected",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

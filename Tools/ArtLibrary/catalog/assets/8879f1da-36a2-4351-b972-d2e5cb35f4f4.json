@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+    "kind": "reference",
+    "hash": "2bf7a7ccba3a0dfc53256e36d475b71c7be358b2b98b098b9b080b95fc9c94f2",
+    "path": "References/Library/2bf7a7ccba3a0dfc53256e36d475b71c7be358b2b98b098b9b080b95fc9c94f2.jpeg",
+    "original": "20261221131258_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 550448,
+    "created": "2026-12-21T23:01:25.699Z",
+    "updated": "2026-12-22T17:37:33.882Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Paired Kelethin shopfronts",
+      "notes": "User capture 20261221131258_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 3
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 14
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 16
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 33
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 54
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 55
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 67
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 70
+    },
+    {
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "term": 74
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 49,
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "details": {
+        "origin": "Personal capture - 20261221131258_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Paired Kelethin shopfronts",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 70,
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.704Z",
+      "value": "keep",
+      "reason": "Two unobstructed facades show roof ribs, finials, decorative arches and door heights against characters.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 107,
+      "asset": "8879f1da-36a2-4351-b972-d2e5cb35f4f4",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:33.882Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

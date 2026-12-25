@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "4680e67a-71ed-44eb-906c-dc380f492129",
+    "kind": "reference",
+    "hash": "49b43be5bd47899af5089e4211d94bfab68dcf7788417ae9ed334e20ac04a1d6",
+    "path": "References/Library/49b43be5bd47899af5089e4211d94bfab68dcf7788417ae9ed334e20ac04a1d6.jpeg",
+    "original": "20261221082858_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 310344,
+    "created": "2026-12-21T23:01:25.046Z",
+    "updated": "2026-12-22T17:38:32.192Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Night crossing between the spires",
+      "notes": "User capture 20261221082858_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 2
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 5
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 13
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 14
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 16
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 54
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 55
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 56
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 61
+    },
+    {
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "term": 62
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 24,
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "details": {
+        "origin": "Personal capture - 20261221082858_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Night crossing between the spires",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 45,
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.050Z",
+      "value": "keep",
+      "reason": "A figure and small trees give scale between bases. Mixed warm and blue light obscures the surface color.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 132,
+      "asset": "4680e67a-71ed-44eb-906c-dc380f492129",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:32.192Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

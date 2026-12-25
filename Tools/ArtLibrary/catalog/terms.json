@@ -1,0 +1,698 @@
+[
+  {
+    "id": 1,
+    "category": "subjects",
+    "name": "Greater Faydark",
+    "normalized": "greater faydark",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 2,
+    "category": "subjects",
+    "name": "Wizard Spires",
+    "normalized": "wizard spires",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 3,
+    "category": "subjects",
+    "name": "Kelethin",
+    "normalized": "kelethin",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 4,
+    "category": "subjects",
+    "name": "Forest",
+    "normalized": "forest",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 5,
+    "category": "subjects",
+    "name": "Trees",
+    "normalized": "trees",
+    "parent": 4,
+    "description": ""
+  },
+  {
+    "id": 6,
+    "category": "subjects",
+    "name": "Canopy",
+    "normalized": "canopy",
+    "parent": 4,
+    "description": ""
+  },
+  {
+    "id": 7,
+    "category": "subjects",
+    "name": "Forest Floor",
+    "normalized": "forest floor",
+    "parent": 4,
+    "description": ""
+  },
+  {
+    "id": 8,
+    "category": "subjects",
+    "name": "Paths",
+    "normalized": "paths",
+    "parent": 4,
+    "description": ""
+  },
+  {
+    "id": 9,
+    "category": "subjects",
+    "name": "Stone Circles",
+    "normalized": "stone circles",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 10,
+    "category": "subjects",
+    "name": "Felwithe Entrance",
+    "normalized": "felwithe entrance",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 11,
+    "category": "subjects",
+    "name": "Crushbone Entrance",
+    "normalized": "crushbone entrance",
+    "parent": 1,
+    "description": ""
+  },
+  {
+    "id": 12,
+    "category": "tags",
+    "name": "gfay-spires-01",
+    "normalized": "gfay-spires-01",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 13,
+    "category": "tags",
+    "name": "wizard spires",
+    "normalized": "wizard spires",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 14,
+    "category": "tags",
+    "name": "greater faydark",
+    "normalized": "greater faydark",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 15,
+    "category": "tags",
+    "name": "night",
+    "normalized": "night",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 16,
+    "category": "tags",
+    "name": "screenshot",
+    "normalized": "screenshot",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 17,
+    "category": "tags",
+    "name": "project-1999",
+    "normalized": "project-1999",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 18,
+    "category": "tags",
+    "name": "low angle",
+    "normalized": "low angle",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 19,
+    "category": "tags",
+    "name": "silhouette",
+    "normalized": "silhouette",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 20,
+    "category": "tags",
+    "name": "forest",
+    "normalized": "forest",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 21,
+    "category": "tags",
+    "name": "map",
+    "normalized": "map",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 22,
+    "category": "tags",
+    "name": "location",
+    "normalized": "location",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 23,
+    "category": "tags",
+    "name": "zone layout",
+    "normalized": "zone layout",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 24,
+    "category": "tags",
+    "name": "paths",
+    "normalized": "paths",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 25,
+    "category": "tags",
+    "name": "footprint",
+    "normalized": "footprint",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 26,
+    "category": "tags",
+    "name": "site layout",
+    "normalized": "site layout",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 27,
+    "category": "tags",
+    "name": "top-down",
+    "normalized": "top-down",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 28,
+    "category": "tags",
+    "name": "character scale",
+    "normalized": "character scale",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 29,
+    "category": "tags",
+    "name": "base detail",
+    "normalized": "base detail",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 30,
+    "category": "tags",
+    "name": "stonework",
+    "normalized": "stonework",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 31,
+    "category": "tags",
+    "name": "gfay-spires-02",
+    "normalized": "gfay-spires-02",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 32,
+    "category": "tags",
+    "name": "gameplay video",
+    "normalized": "gameplay video",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 33,
+    "category": "tags",
+    "name": "daylight",
+    "normalized": "daylight",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 34,
+    "category": "tags",
+    "name": "approach",
+    "normalized": "approach",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 35,
+    "category": "tags",
+    "name": "terrain",
+    "normalized": "terrain",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 36,
+    "category": "tags",
+    "name": "return pass",
+    "normalized": "return pass",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 37,
+    "category": "tags",
+    "name": "reverse angle",
+    "normalized": "reverse angle",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 38,
+    "category": "tags",
+    "name": "shaft profile",
+    "normalized": "shaft profile",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 39,
+    "category": "tags",
+    "name": "upper detail",
+    "normalized": "upper detail",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 40,
+    "category": "tags",
+    "name": "spire tips",
+    "normalized": "spire tips",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 41,
+    "category": "tags",
+    "name": "corner",
+    "normalized": "corner",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 42,
+    "category": "tags",
+    "name": "gfay-spires-03",
+    "normalized": "gfay-spires-03",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 43,
+    "category": "tags",
+    "name": "zone viewer",
+    "normalized": "zone viewer",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 44,
+    "category": "tags",
+    "name": "orthographic",
+    "normalized": "orthographic",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 45,
+    "category": "tags",
+    "name": "steam",
+    "normalized": "steam",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 46,
+    "category": "tags",
+    "name": "north",
+    "normalized": "north",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 47,
+    "category": "tags",
+    "name": "elevation",
+    "normalized": "elevation",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 48,
+    "category": "tags",
+    "name": "full height",
+    "normalized": "full height",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 49,
+    "category": "tags",
+    "name": "east",
+    "normalized": "east",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 50,
+    "category": "tags",
+    "name": "west",
+    "normalized": "west",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 51,
+    "category": "tags",
+    "name": "south",
+    "normalized": "south",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 52,
+    "category": "tags",
+    "name": "overhead",
+    "normalized": "overhead",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 53,
+    "category": "tags",
+    "name": "layout",
+    "normalized": "layout",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 54,
+    "category": "tags",
+    "name": "gfay-manual-01",
+    "normalized": "gfay-manual-01",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 55,
+    "category": "tags",
+    "name": "personal capture",
+    "normalized": "personal capture",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 56,
+    "category": "tags",
+    "name": "nighttime",
+    "normalized": "nighttime",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 57,
+    "category": "tags",
+    "name": "bandit camp",
+    "normalized": "bandit camp",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 58,
+    "category": "tags",
+    "name": "tents",
+    "normalized": "tents",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 59,
+    "category": "tags",
+    "name": "banners",
+    "normalized": "banners",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 60,
+    "category": "tags",
+    "name": "firelight",
+    "normalized": "firelight",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 61,
+    "category": "tags",
+    "name": "lighting",
+    "normalized": "lighting",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 62,
+    "category": "tags",
+    "name": "scale",
+    "normalized": "scale",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 63,
+    "category": "tags",
+    "name": "glyphs",
+    "normalized": "glyphs",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 64,
+    "category": "tags",
+    "name": "upper arms",
+    "normalized": "upper arms",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 65,
+    "category": "tags",
+    "name": "felwithe",
+    "normalized": "felwithe",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 66,
+    "category": "tags",
+    "name": "towers",
+    "normalized": "towers",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 67,
+    "category": "tags",
+    "name": "facade",
+    "normalized": "facade",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 68,
+    "category": "tags",
+    "name": "gate",
+    "normalized": "gate",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 69,
+    "category": "tags",
+    "name": "braziers",
+    "normalized": "braziers",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 70,
+    "category": "tags",
+    "name": "kelethin",
+    "normalized": "kelethin",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 71,
+    "category": "tags",
+    "name": "platforms",
+    "normalized": "platforms",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 72,
+    "category": "tags",
+    "name": "trees",
+    "normalized": "trees",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 73,
+    "category": "tags",
+    "name": "bridges",
+    "normalized": "bridges",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 74,
+    "category": "tags",
+    "name": "huts",
+    "normalized": "huts",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 75,
+    "category": "tags",
+    "name": "lifts",
+    "normalized": "lifts",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 76,
+    "category": "tags",
+    "name": "hardware",
+    "normalized": "hardware",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 77,
+    "category": "tags",
+    "name": "merchant stall",
+    "normalized": "merchant stall",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 78,
+    "category": "tags",
+    "name": "interior",
+    "normalized": "interior",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 79,
+    "category": "tags",
+    "name": "bank",
+    "normalized": "bank",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 80,
+    "category": "tags",
+    "name": "signage",
+    "normalized": "signage",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 81,
+    "category": "tags",
+    "name": "stone circles",
+    "normalized": "stone circles",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 82,
+    "category": "tags",
+    "name": "markings",
+    "normalized": "markings",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 83,
+    "category": "tags",
+    "name": "lintel",
+    "normalized": "lintel",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 84,
+    "category": "tags",
+    "name": "forest floor",
+    "normalized": "forest floor",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 85,
+    "category": "tags",
+    "name": "orc camp",
+    "normalized": "orc camp",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 86,
+    "category": "tags",
+    "name": "crushbone",
+    "normalized": "crushbone",
+    "parent": null,
+    "description": ""
+  },
+  {
+    "id": 87,
+    "category": "tags",
+    "name": "posts",
+    "normalized": "posts",
+    "parent": null,
+    "description": ""
+  }
+]

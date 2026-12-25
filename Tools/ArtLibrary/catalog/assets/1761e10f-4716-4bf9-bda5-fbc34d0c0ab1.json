@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+    "kind": "reference",
+    "hash": "858135ec4e8c0377d2ada0e0c1ee0fed89dd45e369faf380b7ce4bddfe7660bf",
+    "path": "References/Library/858135ec4e8c0377d2ada0e0c1ee0fed89dd45e369faf380b7ce4bddfe7660bf.jpeg",
+    "original": "20261221082520_1.jpg",
+    "width": 2560,
+    "height": 1369,
+    "bytes": 419630,
+    "created": "2026-12-21T23:01:24.966Z",
+    "updated": "2026-12-22T17:38:36.065Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Bandit camp by firelight",
+      "notes": "User capture 20261221082520_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 1
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 14
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 16
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 54
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 55
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 56
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 57
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 58
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 59
+    },
+    {
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "term": 60
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 21,
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "details": {
+        "origin": "Personal capture - 20261221082520_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Bandit camp by firelight",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 42,
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:24.974Z",
+      "value": "keep",
+      "reason": "The fire separates the tent silhouettes and banner from the dark hillside. Figures establish scale despite nameplates.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 135,
+      "asset": "1761e10f-4716-4bf9-bda5-fbc34d0c0ab1",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:36.065Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

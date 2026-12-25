@@ -3,6 +3,7 @@ import multipart from "@fastify/multipart";
 import swagger from "@fastify/swagger";
 import files from "@fastify/static";
 import { database, check } from "./database.ts";
+import { exportCatalog, restoreOnFirstLaunch } from "./catalog.ts";
 import { library } from "./library.ts";
 import { join } from "node:path";
 import {
@@ -18,6 +19,7 @@ import sharp from "sharp";
 import { directions, groups, common, concept } from "../shared/model.ts";
 export async function app(root: string) {
   const server = Fastify({ bodyLimit: 8 * 1024 * 1024 });
+  restoreOnFirstLaunch(root);
   const store = database(root);
   const { db, all, one, run, cache, data, transaction } = store;
   const { query, term, event, edit, ingest, detail, current } = library(store);
@@ -315,6 +317,7 @@ export async function app(root: string) {
     }
     return reply.type("image/webp").send(createReadStream(path));
   });
+  server.post("/api/catalog/export", async () => exportCatalog(root));
   server.post("/api/backup", async () => {
     const name = "manual-" + Date.now() + ".sqlite";
     snapshot(join(folder, name));

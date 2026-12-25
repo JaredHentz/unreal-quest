@@ -1,0 +1,115 @@
+{
+  "asset": {
+    "id": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+    "kind": "reference",
+    "hash": "2d9323950db02b973684ea58ef4b7ad2d588e33dee80fc18719c2d2795a96eb6",
+    "path": "References/Library/2d9323950db02b973684ea58ef4b7ad2d588e33dee80fc18719c2d2795a96eb6.png",
+    "original": "Ypy5ci6UCK8-gnear207-29.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 553337,
+    "created": "2026-12-20T16:23:02.907Z",
+    "updated": "2026-12-20T16:28:26.378Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Clearing entrance and far base",
+      "description": "From between the near bases toward the far side of the clearing. Project 1999 gameplay at approximately 3:27.29.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 2
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 5
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 13
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 14
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 16
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 17
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 20
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 26
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 28
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 31
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 32
+    },
+    {
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "term": 33
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 8,
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 3:27.29 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=207s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "From between the near bases toward the far side of the clearing. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 7,
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:02.912Z",
+      "value": "keep",
+      "reason": "Shows how far apart the near and far supports appear with two characters for scale. Fog softens the far face.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 22,
+      "asset": "8373c0f7-378e-4773-bfe3-0f57d3e84534",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:26.378Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

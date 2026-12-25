@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+    "kind": "reference",
+    "hash": "a489310fc589f3ac347f71668580d4365dcf63910ce6d77d0655f22918a92319",
+    "path": "References/Library/a489310fc589f3ac347f71668580d4365dcf63910ce6d77d0655f22918a92319.jpeg",
+    "original": "20261221131621_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 619372,
+    "created": "2026-12-21T23:01:26.168Z",
+    "updated": "2026-12-22T17:36:27.142Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Crushbone banner beside the fire",
+      "notes": "User capture 20261221131621_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 11
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 14
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 16
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 33
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 54
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 55
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 59
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 60
+    },
+    {
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "term": 86
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 67,
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "details": {
+        "origin": "Personal capture - 20261221131621_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Crushbone banner beside the fire",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 88,
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:26.172Z",
+      "value": "keep",
+      "reason": "Close view preserves the red emblem, split hem and hanging bar. Strong prop reference despite the cropped fire.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 89,
+      "asset": "dcae4f98-3558-4c13-ba4f-d09709c8aab0",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:36:27.142Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

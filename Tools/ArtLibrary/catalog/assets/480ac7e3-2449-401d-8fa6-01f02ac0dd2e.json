@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+    "kind": "reference",
+    "hash": "85f50d4fdab696b86db66335b8b8ce6547a5a15d2fbf945b8033adf33ce74b87",
+    "path": "References/Library/85f50d4fdab696b86db66335b8b8ce6547a5a15d2fbf945b8033adf33ce74b87.jpeg",
+    "original": "20261221131112_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 433257,
+    "created": "2026-12-21T23:01:25.439Z",
+    "updated": "2026-12-22T17:37:54.434Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Kelethin bridge spans from below",
+      "notes": "User capture 20261221131112_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 3
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 5
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 14
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 16
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 33
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 54
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 55
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 70
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 71
+    },
+    {
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "term": 73
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 39,
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "details": {
+        "origin": "Personal capture - 20261221131112_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Kelethin bridge spans from below",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 60,
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.443Z",
+      "value": "keep",
+      "reason": "The underside angle separates sagging spans from sloped ramps and multiple deck heights. Minor text at lower left.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 117,
+      "asset": "480ac7e3-2449-401d-8fa6-01f02ac0dd2e",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:54.434Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+    "kind": "reference",
+    "hash": "2c4e884448dfc308d8f960a1be883b1d8403801d30a1b6685ed63873e0f62730",
+    "path": "References/Library/2c4e884448dfc308d8f960a1be883b1d8403801d30a1b6685ed63873e0f62730.jpeg",
+    "original": "20261221131232_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 552977,
+    "created": "2026-12-21T23:01:25.647Z",
+    "updated": "2026-12-22T17:37:38.091Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Suspension bridge facing a round hut",
+      "notes": "User capture 20261221131232_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 3
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 14
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 16
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 33
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 54
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 55
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 70
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 73
+    },
+    {
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "term": 74
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 47,
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "details": {
+        "origin": "Personal capture - 20261221131232_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Suspension bridge facing a round hut",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 68,
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.654Z",
+      "value": "keep",
+      "reason": "Centered view clearly relates the sagging bridge, rope sides, timber posts and entry facade.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 109,
+      "asset": "0febd9ad-16dc-4cac-bd09-89e301492f6b",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:38.091Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "asset": {
+    "id": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+    "kind": "reference",
+    "hash": "2307a78da9430a21871057cb884e3f54c0a1aae3df57b9d66952350ee747be22",
+    "path": "References/Library/2307a78da9430a21871057cb884e3f54c0a1aae3df57b9d66952350ee747be22.png",
+    "original": "Ypy5ci6UCK8-g989-20.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 769426,
+    "created": "2026-12-20T16:23:02.885Z",
+    "updated": "2026-12-20T16:28:27.551Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Raised view of the tree and path edge",
+      "description": "Looking down toward the tree, path and left-hand base. Project 1999 gameplay at approximately 16:29.20.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 2
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 5
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 8
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 13
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 14
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 16
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 17
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 20
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 24
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 31
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 32
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 33
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 35
+    },
+    {
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "term": 36
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 7,
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 16:29.20 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=989s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "Looking down toward the tree, path and left-hand base. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 6,
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:02.890Z",
+      "value": "keep",
+      "reason": "Shows how the path skirts a small tree near the corner and how the lower face meets grass. Limited architectural detail.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 23,
+      "asset": "2d9740e5-e9cd-411f-8a2c-c3a1e930ca4e",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:27.551Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

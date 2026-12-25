@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+    "kind": "reference",
+    "hash": "9b3e88d3390eb6d2fc4cf6d365118c3677c953ace7f5d14e8d5664e53d478e70",
+    "path": "References/Library/9b3e88d3390eb6d2fc4cf6d365118c3677c953ace7f5d14e8d5664e53d478e70.jpeg",
+    "original": "20261221131448_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 554898,
+    "created": "2026-12-21T23:01:25.925Z",
+    "updated": "2026-12-22T17:37:13.358Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Lift arm beneath adjoining platforms",
+      "notes": "User capture 20261221131448_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 3
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 5
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 14
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 16
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 33
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 54
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 55
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 70
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 73
+    },
+    {
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "term": 75
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 58,
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "details": {
+        "origin": "Personal capture - 20261221131448_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Lift arm beneath adjoining platforms",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 79,
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.928Z",
+      "value": "keep",
+      "reason": "Wide angle shows the arm reaching beyond the trunk and its clearance relative to surrounding decks.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 98,
+      "asset": "afefe704-0982-4448-a68e-0c7375ebbaf3",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:13.358Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

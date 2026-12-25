@@ -1,0 +1,109 @@
+{
+  "asset": {
+    "id": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+    "kind": "reference",
+    "hash": "53453f524ded08cd901d2f023e49a36459093abfe8b18f7fefb419b3c99a77e1",
+    "path": "References/Library/53453f524ded08cd901d2f023e49a36459093abfe8b18f7fefb419b3c99a77e1.jpeg",
+    "original": "20261221130904_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 658332,
+    "created": "2026-12-21T23:01:25.222Z",
+    "updated": "2026-12-22T17:38:14.973Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Felwithe across the rolling path",
+      "notes": "User capture 20261221130904_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 5
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 8
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 10
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 14
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 16
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 24
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 33
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 34
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 54
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 55
+    },
+    {
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "term": 65
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 31,
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "details": {
+        "origin": "Personal capture - 20261221130904_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Felwithe across the rolling path",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 52,
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.226Z",
+      "value": "keep",
+      "reason": "The winding approach frames the gate between trunks and hills. Useful for staging the reveal through haze.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 125,
+      "asset": "a947bbe4-08e5-441f-9e1d-a7630383003b",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:14.973Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

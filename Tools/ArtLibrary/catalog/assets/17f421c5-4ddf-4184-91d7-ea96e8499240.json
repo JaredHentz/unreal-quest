@@ -1,0 +1,115 @@
+{
+  "asset": {
+    "id": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+    "kind": "reference",
+    "hash": "84bbe698ddc3f74a425c6d4f627078413f3c21bc54611575589391726cc42632",
+    "path": "References/Library/84bbe698ddc3f74a425c6d4f627078413f3c21bc54611575589391726cc42632.png",
+    "original": "Ypy5ci6UCK8-gtilt224-88.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 707928,
+    "created": "2026-12-20T16:23:03.016Z",
+    "updated": "2026-12-20T16:28:19.377Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Four bases around the central tree",
+      "description": "From the inner path across the formation toward the central tree. Project 1999 gameplay at approximately 3:44.88.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 2
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 5
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 13
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 14
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 16
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 17
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 20
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 26
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 28
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 31
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 32
+    },
+    {
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "term": 33
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 12,
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 3:44.88 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=224s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "From the inner path across the formation toward the central tree. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 11,
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:03.021Z",
+      "value": "keep",
+      "reason": "Near and far feet can be read together around the tree. Useful for comparing the plan reference against the actual play space.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 18,
+      "asset": "17f421c5-4ddf-4184-91d7-ea96e8499240",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:19.377Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

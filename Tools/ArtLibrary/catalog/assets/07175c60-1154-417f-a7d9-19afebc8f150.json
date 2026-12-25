@@ -1,0 +1,111 @@
+{
+  "asset": {
+    "id": "07175c60-1154-417f-a7d9-19afebc8f150",
+    "kind": "reference",
+    "hash": "37cee61856778c82bad974bf75491321c34e6c453981eb006125dc8188a7a50a",
+    "path": "References/Library/37cee61856778c82bad974bf75491321c34e6c453981eb006125dc8188a7a50a.png",
+    "original": "overhead.png",
+    "width": 2400,
+    "height": 2400,
+    "bytes": 13869547,
+    "created": "2026-12-20T17:26:13.061Z",
+    "updated": "2026-12-20T17:55:22.847Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Wizard Spires - Overhead looking straight down, north up",
+      "description": "Overhead looking straight down, north up. Terrain and path visible.",
+      "notes": "Local still renderer. FPILLAR at /loc -2025.10, -442.84, -5.17. Orthographic width 404 zone units. Original geometry and textures, viewer lighting, no foliage, fog or UI. Not live gameplay. See project progress for capture settings."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 2
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 8
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 13
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 14
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 24
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 42
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 43
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 44
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 45
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 52
+    },
+    {
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "term": 53
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 20,
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "details": {
+        "origin": "Local Steam installation, gfaydark.s3d and gfaydark_obj.s3d",
+        "url": "https://store.steampowered.com/app/205710/EverQuest/",
+        "sourceType": "Zone viewer still",
+        "creator": "EverQuest / local viewer capture",
+        "client": "EverQuest F2P (Steam), S3D zone data",
+        "location": "Greater Faydark / Wizard Spires",
+        "view": "Overhead looking straight down, north up",
+        "rights": "Unknown. Local reference only. No redistribution clearance.",
+        "attribution": "EverQuest. Steam link identifies the client. Original release version unverified."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 29,
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T17:26:13.069Z",
+      "value": "keep",
+      "reason": "All four base orientations, inward offsets and the bend in the path are visible together. Use for layout alongside the elevations. Trees hidden.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 30,
+      "asset": "07175c60-1154-417f-a7d9-19afebc8f150",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:22.847Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

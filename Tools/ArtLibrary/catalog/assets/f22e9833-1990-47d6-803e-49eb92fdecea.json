@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "f22e9833-1990-47d6-803e-49eb92fdecea",
+    "kind": "reference",
+    "hash": "c713a69e0a6574780e450e5f9c4fd687a295d5dc155b92773b2b7895e5e6b5d4",
+    "path": "References/Library/c713a69e0a6574780e450e5f9c4fd687a295d5dc155b92773b2b7895e5e6b5d4.jpeg",
+    "original": "20261221131158_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 605004,
+    "created": "2026-12-21T23:01:25.567Z",
+    "updated": "2026-12-22T17:37:45.148Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Raised lift beside the ramp",
+      "notes": "User capture 20261221131158_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 3
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 14
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 16
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 33
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 54
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 55
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 62
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 70
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 75
+    },
+    {
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "term": 76
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 44,
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "details": {
+        "origin": "Personal capture - 20261221131158_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Raised lift beside the ramp",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 65,
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.571Z",
+      "value": "keep",
+      "reason": "Side profile separates the moving deck, angled arm and trunk band. A guard gives a useful height reference.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 112,
+      "asset": "f22e9833-1990-47d6-803e-49eb92fdecea",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:45.148Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

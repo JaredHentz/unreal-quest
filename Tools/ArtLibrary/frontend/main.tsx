@@ -866,6 +866,29 @@ function App() {
               review mode include A to approve, R to reject, S to skip and U to
               undo.
             </p>
+            <h3>Private Git catalog</h3>
+            <p>
+              Save metadata and review history to Tools/ArtLibrary/catalog. This
+              checks the originals and updates local files without committing or
+              pushing.
+            </p>
+            <Button
+              onClick={() =>
+                api("catalog/export", {})
+                  .then((x) =>
+                    alert(
+                      "Exported " +
+                        x.assets +
+                        " records. Verified " +
+                        x.originals +
+                        " originals.",
+                    ),
+                  )
+                  .catch(alert)
+              }
+            >
+              Export catalog
+            </Button>
             <h3>Local backups</h3>
             <p>
               Daily snapshots keep the last 14 days of database backups in

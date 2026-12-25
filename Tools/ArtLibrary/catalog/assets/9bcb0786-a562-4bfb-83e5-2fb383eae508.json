@@ -1,0 +1,109 @@
+{
+  "asset": {
+    "id": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+    "kind": "reference",
+    "hash": "9954d79845852de89097cfd7cfddd55a42e568974f072e024cd09b41335c6a4d",
+    "path": "References/Library/9954d79845852de89097cfd7cfddd55a42e568974f072e024cd09b41335c6a4d.jpeg",
+    "original": "20261221130721_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 492658,
+    "created": "2026-12-21T23:01:25.093Z",
+    "updated": "2026-12-22T17:38:20.352Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Looking down into the spire clearing",
+      "notes": "User capture 20261221130721_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 2
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 5
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 8
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 13
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 14
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 16
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 24
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 33
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 34
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 54
+    },
+    {
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "term": 55
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 26,
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "details": {
+        "origin": "Personal capture - 20261221130721_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Looking down into the spire clearing",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 47,
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.098Z",
+      "value": "keep",
+      "reason": "The elevated view connects the path and staggered bases to the hillside. Fog and foliage conceal parts of the formation.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 130,
+      "asset": "9bcb0786-a562-4bfb-83e5-2fb383eae508",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:20.352Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

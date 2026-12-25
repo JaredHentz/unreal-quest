@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "2a3a5914-9e32-475b-97a4-70d89f407594",
+    "kind": "reference",
+    "hash": "0fd2ea4a1b95c49427f36ac7087aa9f1b3008f241b65f995f24da7715a1f56ad",
+    "path": "References/Library/0fd2ea4a1b95c49427f36ac7087aa9f1b3008f241b65f995f24da7715a1f56ad.jpeg",
+    "original": "20261221131602_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 598318,
+    "created": "2026-12-21T23:01:26.122Z",
+    "updated": "2026-12-22T17:36:41.158Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Crushbone approach between trees",
+      "notes": "User capture 20261221131602_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 5
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 11
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 14
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 16
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 33
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 34
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 54
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 55
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 72
+    },
+    {
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "term": 86
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 65,
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "details": {
+        "origin": "Personal capture - 20261221131602_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Crushbone approach between trees",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 86,
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:26.127Z",
+      "value": "keep",
+      "reason": "Foreground trunks frame the gateway and show the reveal from below. The ridge cuts across the threshold.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 91,
+      "asset": "2a3a5914-9e32-475b-97a4-70d89f407594",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:36:41.158Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

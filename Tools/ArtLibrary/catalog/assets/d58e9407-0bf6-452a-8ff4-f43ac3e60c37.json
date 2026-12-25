@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+    "kind": "reference",
+    "hash": "88886e5841c3af4579a5ada2985628f066091b914a799795a8827da78820416b",
+    "path": "References/Library/88886e5841c3af4579a5ada2985628f066091b914a799795a8827da78820416b.jpeg",
+    "original": "20261221131103_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 383595,
+    "created": "2026-12-21T23:01:25.415Z",
+    "updated": "2026-12-22T17:37:55.737Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Kelethin decks through a central trunk",
+      "notes": "User capture 20261221131103_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 3
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 5
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 14
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 16
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 33
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 54
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 55
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 70
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 71
+    },
+    {
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "term": 72
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 38,
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "details": {
+        "origin": "Personal capture - 20261221131103_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Kelethin decks through a central trunk",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 59,
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.419Z",
+      "value": "keep",
+      "reason": "Useful for foreground trunk width and layers of platforms fading into fog. The trunk blocks the main junction.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 118,
+      "asset": "d58e9407-0bf6-452a-8ff4-f43ac3e60c37",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:55.737Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

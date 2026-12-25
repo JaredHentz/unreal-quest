@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "10c2886f-ba70-4753-bf29-e74c6894137a",
+    "kind": "reference",
+    "hash": "86ead71ec599f2daeedee1faf04c9c442513659a4174aa56fc66df2aa6a7c790",
+    "path": "References/Library/86ead71ec599f2daeedee1faf04c9c442513659a4174aa56fc66df2aa6a7c790.jpeg",
+    "original": "20261221131154_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 610788,
+    "created": "2026-12-21T23:01:25.541Z",
+    "updated": "2026-12-22T17:37:49.000Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Lift bracket and deck underside",
+      "notes": "User capture 20261221131154_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 3
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 14
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 16
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 33
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 54
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 55
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 70
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 75
+    },
+    {
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "term": 76
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 43,
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "details": {
+        "origin": "Personal capture - 20261221131154_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Lift bracket and deck underside",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 64,
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.546Z",
+      "value": "keep",
+      "reason": "Close upward view resolves the bracket bends, trunk band, plank direction and repeated metal plates.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 113,
+      "asset": "10c2886f-ba70-4753-bf29-e74c6894137a",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:49.000Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

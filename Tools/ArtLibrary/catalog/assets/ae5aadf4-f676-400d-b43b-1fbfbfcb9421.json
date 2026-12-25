@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+    "kind": "reference",
+    "hash": "983f7a76bd33b987d96e5fdd68c812e37faeb2d8db0f596d17ec037e05adaa52",
+    "path": "References/Library/983f7a76bd33b987d96e5fdd68c812e37faeb2d8db0f596d17ec037e05adaa52.jpeg",
+    "original": "20261221130909_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 589634,
+    "created": "2026-12-21T23:01:25.247Z",
+    "updated": "2026-12-22T17:38:13.496Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Felwithe tower skyline",
+      "notes": "User capture 20261221130909_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 10
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 14
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 16
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 33
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 54
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 55
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 65
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 66
+    },
+    {
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "term": 67
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 32,
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "details": {
+        "origin": "Personal capture - 20261221130909_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Felwithe tower skyline",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 53,
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.251Z",
+      "value": "keep",
+      "reason": "Clear separation of roof peaks, tower heights and the long curtain wall. Foreground rise masks the lower gate.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 124,
+      "asset": "ae5aadf4-f676-400d-b43b-1fbfbfcb9421",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:13.496Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

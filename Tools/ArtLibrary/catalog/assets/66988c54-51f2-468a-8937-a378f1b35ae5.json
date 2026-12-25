@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "66988c54-51f2-468a-8937-a378f1b35ae5",
+    "kind": "reference",
+    "hash": "a3766955258125e6fdaf75d6c2bbd5d55be000bb1a56974da3c8280118f2c286",
+    "path": "References/Library/a3766955258125e6fdaf75d6c2bbd5d55be000bb1a56974da3c8280118f2c286.jpeg",
+    "original": "20261221130730_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 365578,
+    "created": "2026-12-21T23:01:25.118Z",
+    "updated": "2026-12-22T17:38:18.998Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Three spire bases and a figure",
+      "notes": "User capture 20261221130730_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 2
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 13
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 14
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 16
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 29
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 33
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 54
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 55
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 62
+    },
+    {
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "term": 63
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 27,
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "details": {
+        "origin": "Personal capture - 20261221130730_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Three spire bases and a figure",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 48,
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.123Z",
+      "value": "keep",
+      "reason": "Excellent comparison of adjoining glyph faces, flared corners and a tiny figure at ground level. Use for proportions and ground contact.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 129,
+      "asset": "66988c54-51f2-468a-8937-a378f1b35ae5",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:18.998Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

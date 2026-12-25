@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "56c02083-a639-4764-af8f-05eae5a272cc",
+    "kind": "reference",
+    "hash": "093a6d513c1f9783e57a3b36428f56bafb262dd3b5421fc26d1d2b85ba047426",
+    "path": "References/Library/093a6d513c1f9783e57a3b36428f56bafb262dd3b5421fc26d1d2b85ba047426.jpeg",
+    "original": "20261221130927_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 639401,
+    "created": "2026-12-21T23:01:25.303Z",
+    "updated": "2026-12-22T17:38:10.429Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Felwithe side wall and entry arch",
+      "notes": "User capture 20261221130927_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 10
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 14
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 16
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 33
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 54
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 55
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 65
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 68
+    },
+    {
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "term": 69
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 34,
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "details": {
+        "origin": "Personal capture - 20261221130927_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Felwithe side wall and entry arch",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 55,
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.311Z",
+      "value": "keep",
+      "reason": "The oblique angle shows wall thickness, sloped foundations and projecting trim. Near masonry is soft.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 122,
+      "asset": "56c02083-a639-4764-af8f-05eae5a272cc",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:10.429Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

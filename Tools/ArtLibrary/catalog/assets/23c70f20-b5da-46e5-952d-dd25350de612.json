@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "23c70f20-b5da-46e5-952d-dd25350de612",
+    "kind": "reference",
+    "hash": "031658c104b2c329b4eb4ed6a0ce6ebb680eb71c09fd795a5595e9267bca0368",
+    "path": "References/Library/031658c104b2c329b4eb4ed6a0ce6ebb680eb71c09fd795a5595e9267bca0368.jpeg",
+    "original": "20261221131031_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 560476,
+    "created": "2026-12-21T23:01:25.363Z",
+    "updated": "2026-12-22T17:38:02.324Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Bandit camp frontage",
+      "notes": "User capture 20261221131031_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 1
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 14
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 16
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 33
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 54
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 55
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 57
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 58
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 59
+    },
+    {
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "term": 62
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 36,
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "details": {
+        "origin": "Personal capture - 20261221131031_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Bandit camp frontage",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 57,
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.367Z",
+      "value": "keep",
+      "reason": "Clear layout of standard, cone tent, awnings and fire. Standing figures supply scale for each shelter.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 120,
+      "asset": "23c70f20-b5da-46e5-952d-dd25350de612",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:02.324Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

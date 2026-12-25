@@ -1,7 +1,7 @@
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
-export function database(root: string) {
+export function database(root: string, filename = "library.sqlite") {
   const data = join(root, "Tools/ArtLibrary/data"),
     cache = join(root, "Tools/ArtLibrary/cache/thumbnails");
   for (const dir of [
@@ -12,7 +12,7 @@ export function database(root: string) {
     join(root, "ConceptArt/Library"),
   ])
     mkdirSync(dir, { recursive: true });
-  const db = new DatabaseSync(join(data, "library.sqlite"));
+  const db = new DatabaseSync(join(data, filename));
   db.exec(
     "PRAGMA journal_mode=WAL;PRAGMA foreign_keys=ON;PRAGMA busy_timeout=5000;",
   );

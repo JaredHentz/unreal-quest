@@ -1,0 +1,123 @@
+{
+  "asset": {
+    "id": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+    "kind": "reference",
+    "hash": "099f0dda7a4edd4837358efa8c3b85a2d06fde21cd5c1c06e211e40563d7a6b1",
+    "path": "References/Library/099f0dda7a4edd4837358efa8c3b85a2d06fde21cd5c1c06e211e40563d7a6b1.png",
+    "original": "Ypy5ci6UCK8-gtilt221-48.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 619936,
+    "created": "2026-12-20T16:23:02.952Z",
+    "updated": "2026-12-20T16:28:23.411Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Looking back uphill along the trail",
+      "description": "Looking back up the trail from below a grassy bank. Project 1999 gameplay at approximately 3:41.48.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 2
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 5
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 8
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 13
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 14
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 16
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 17
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 20
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 24
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 31
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 32
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 33
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 35
+    },
+    {
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "term": 37
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 10,
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 3:41.48 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=221s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "Looking back up the trail from below a grassy bank. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 9,
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:02.958Z",
+      "value": "keep",
+      "reason": "Shows a support rising from sloped ground, another across the path and a tree inside the group. A strong guide for terrain placement.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 20,
+      "asset": "7736ee43-2113-48b7-a5fd-9c7e1ddcc878",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:23.411Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

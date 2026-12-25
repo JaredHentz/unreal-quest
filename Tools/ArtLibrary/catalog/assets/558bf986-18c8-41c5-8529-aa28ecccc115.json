@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "558bf986-18c8-41c5-8529-aa28ecccc115",
+    "kind": "reference",
+    "hash": "526f7d0a05bfb828ec3ec02822c0e0d7d25bf8e9b0b0400befa2dee54c68fcf4",
+    "path": "References/Library/526f7d0a05bfb828ec3ec02822c0e0d7d25bf8e9b0b0400befa2dee54c68fcf4.jpeg",
+    "original": "20261221131530_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 668463,
+    "created": "2026-12-21T23:01:26.031Z",
+    "updated": "2026-12-22T17:37:00.363Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Orc camp from the hillside",
+      "notes": "User capture 20261221131530_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 1
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 5
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 14
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 16
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 20
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 33
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 54
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 55
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 58
+    },
+    {
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "term": 85
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 62,
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "details": {
+        "origin": "Personal capture - 20261221131530_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Orc camp from the hillside",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 83,
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:26.037Z",
+      "value": "keep",
+      "reason": "The elevated angle shows tent separation, uneven ground and how the camp sits among mature trees.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 94,
+      "asset": "558bf986-18c8-41c5-8529-aa28ecccc115",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:00.363Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

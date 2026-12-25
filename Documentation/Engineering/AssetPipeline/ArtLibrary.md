@@ -59,7 +59,7 @@ Store metadata in SQLite via node:sqlite with versioned SQL migrations, foreign 
 
 Use pnpm and shared TypeScript types. Keep routes, services and database access separate. Use direct SQL. The REST API covers asset search, metadata, originals, thumbnails, imports, hash checks, individual and bulk edits, AI reviews, human decisions, subjects and collections.
 
-Keep the application under `Tools/ArtLibrary/`. The Windows launcher `Start-ArtLibrary.cmd` starts the service on loopback and opens the browser. Keep `data/library.sqlite`, database sidecar files, `cache/thumbnails/` and both original image libraries out of Git. Version the application, SQL migrations, tests and documentation.
+Keep the application under `Tools/ArtLibrary/`. The Windows launcher `Start-ArtLibrary.cmd` starts the service on loopback and opens the browser. Keep SQLite, sidecars, thumbnails and unmanaged copies local. Version the JSON catalog and use Git LFS for managed originals in the private repository.
 
 Remote hosting and MCP integration are deferred. Remote hosting can keep this API and local server storage. Reconsider PostgreSQL if sustained concurrent writes cause delays or multiple servers need to write to the same database.
 
@@ -78,7 +78,7 @@ Remote hosting and MCP integration are deferred. Remote hosting can keep this AP
 
 ## Checks and open decisions
 
-The reference checklist calls for source, location, viewing direction and rights. The existing concept scaffold contains six directions and separate refinement and approval folders. The project has no selected style. The flat folders apply to new library imports only. Git ignores cover both image libraries, dependencies, build output, database and cache.
+The reference checklist calls for source, location, viewing direction and rights. The existing concept scaffold contains six directions and separate refinement and approval folders. The project has no selected style. The flat folders apply to new library imports only. Git ignores cover unmanaged imports, dependencies, build output, database and cache.
 
 The Codex environment provides Node.js 24.22.3 and pnpm 11.25.0. An in-memory check with its bundled SQLite 3.54.1 returned Greater Faydark, Wizard Spires and Runes while excluding an unrelated root. FTS5 matched "spire" in "North Spire". The Windows launcher can find the bundled runtime when Node is absent from PATH.
 
@@ -88,3 +88,9 @@ All ten workflow decisions are agreed. The [app and operating guide](../../../To
 
 Browser checks used three disposable swatches. Single-key rejection advanced immediately, undo restored the item, approval advanced, disabling the bypass opened the reason form and the preference persisted after reload. Verified the live empty table and import controls. No project art was imported or approved. A simulated retention test kept 14 daily backups plus the manual backup. Restoring a full ZIP to a clean temporary folder recovered metadata, byte-identical original content and a regenerated thumbnail. The application trusts local clients to respect the human and agent roles.
 
+
+## Private catalog recovery
+
+The private repository stores managed originals by SHA-256 and one JSON file per asset UUID. Version 1 of the manifest records the database schema version, sequence counters and checksums for the terms and asset files. Source records, tags, subject and collection links, input relationships, purge markers and both review streams retain their IDs. Search and thumbnails are derived locally. See the [recovery workflow](../../../Tools/ArtLibrary/README.md#private-catalog).
+
+The catalog test covers damaged originals, metadata checksum failures, existing database protection, concept inputs, review history, search and thumbnail regeneration. The initial export contains 66 managed references. Keep third-party media and history private. Account-wide LFS usage remains unverified.

@@ -1,0 +1,116 @@
+{
+  "asset": {
+    "id": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+    "kind": "reference",
+    "hash": "f71b2f1b9bfd880eca33bf74924e8ff787212820274ac53d0c489c24a480316b",
+    "path": "References/Library/f71b2f1b9bfd880eca33bf74924e8ff787212820274ac53d0c489c24a480316b.jpeg",
+    "original": "Greaterfaydark.jpg",
+    "width": 550,
+    "height": 532,
+    "bytes": 104613,
+    "created": "2026-12-20T16:11:30.264Z",
+    "updated": "2026-12-20T17:55:39.694Z",
+    "meta": {
+      "authenticity": "Unknown",
+      "title": "Zone context · Wizard Spires at marker 4",
+      "description": "The southern road crosses marker 4 near the Lesser Faydark branch. The Project 1999 map key places the spires near /loc -2035, -456.",
+      "notes": "Supporting map only. Not a screenshot."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 2
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 8
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 12
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 13
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 14
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 21
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 22
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 23
+    },
+    {
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "term": 24
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 2,
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "details": {
+        "origin": "https://p99wiki.com/Greater_Faydark",
+        "url": "https://p99wiki.com/images/Greaterfaydark.jpg",
+        "sourceType": "Community zone map",
+        "client": "EverQuest (classic zone map)",
+        "location": "Greater Faydark · Wizard Spires · Faydwer",
+        "view": "North up",
+        "rights": "Unknown. Third-party reference only. No redistribution clearance.",
+        "attribution": "Community cartography. Original author unverified."
+      }
+    },
+    {
+      "id": 3,
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "details": {
+        "origin": "https://www.eqarchives.com/zones/view/gfaydark",
+        "url": "https://www.eqarchives.com/static/images/zone_maps/Map_gfaydark.jpg",
+        "sourceType": "Community zone map",
+        "client": "EverQuest (classic zone map)",
+        "location": "Greater Faydark · Wizard Spires · Faydwer",
+        "view": "North up",
+        "rights": "Unknown. Third-party reference only. No redistribution clearance.",
+        "attribution": "Community cartography. Original author unverified."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 2,
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:11:30.270Z",
+      "value": "keep",
+      "reason": "Useful for placing the encounter relative to the zone entrance and road. Symbols are schematic. Do not infer dimensions from them.",
+      "score": 3,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 37,
+      "asset": "fc3a0205-aae6-4baf-b1ef-8ef8f6ba9e0a",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T17:55:39.694Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

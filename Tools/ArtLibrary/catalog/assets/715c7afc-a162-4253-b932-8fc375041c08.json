@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "715c7afc-a162-4253-b932-8fc375041c08",
+    "kind": "reference",
+    "hash": "5da3985ee58c207f8ba1883f9c6ba12471a0a83d6e39cd29ee896448a2398bb2",
+    "path": "References/Library/5da3985ee58c207f8ba1883f9c6ba12471a0a83d6e39cd29ee896448a2398bb2.jpeg",
+    "original": "20261221131518_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 616133,
+    "created": "2026-12-21T23:01:26.003Z",
+    "updated": "2026-12-22T17:37:02.823Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Orc shelters and occupants",
+      "notes": "User capture 20261221131518_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 1
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 14
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 16
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 33
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 54
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 55
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 58
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 62
+    },
+    {
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "term": 85
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 61,
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "details": {
+        "origin": "Personal capture - 20261221131518_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Orc shelters and occupants",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 82,
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:26.008Z",
+      "value": "keep",
+      "reason": "Front view shows the hide pattern, doorway motifs and shelter proportions against several orcs. Labels cross the entrances.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 95,
+      "asset": "715c7afc-a162-4253-b932-8fc375041c08",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:02.823Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

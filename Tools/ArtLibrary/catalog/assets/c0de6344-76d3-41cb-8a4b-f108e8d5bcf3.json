@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+    "kind": "reference",
+    "hash": "3f9b62f480d67dede44a4668485c8851ed490603b9159edeccf9a9aa6515b026",
+    "path": "References/Library/3f9b62f480d67dede44a4668485c8851ed490603b9159edeccf9a9aa6515b026.jpeg",
+    "original": "20261221131219_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 592247,
+    "created": "2026-12-21T23:01:25.622Z",
+    "updated": "2026-12-22T17:37:40.860Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Kelethin across several levels",
+      "notes": "User capture 20261221131219_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 3
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 14
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 16
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 33
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 54
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 55
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 70
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 73
+    },
+    {
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "term": 74
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 46,
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "details": {
+        "origin": "Personal capture - 20261221131219_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Kelethin across several levels",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 67,
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.627Z",
+      "value": "keep",
+      "reason": "The far ramps link distinct hut clusters at different heights. A merchant label obscures part of the nearest roofline.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 110,
+      "asset": "c0de6344-76d3-41cb-8a4b-f108e8d5bcf3",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:40.860Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

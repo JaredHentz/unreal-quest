@@ -1,0 +1,111 @@
+{
+  "asset": {
+    "id": "3de2f7df-a482-4c13-855b-9d569682b024",
+    "kind": "reference",
+    "hash": "182a07cffd5ff97609672218df000e395fe8f7438d417a96b9c25d0c1affffeb",
+    "path": "References/Library/182a07cffd5ff97609672218df000e395fe8f7438d417a96b9c25d0c1affffeb.png",
+    "original": "Ypy5ci6UCK8-gnear209-80.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 622072,
+    "created": "2026-12-20T16:23:02.929Z",
+    "updated": "2026-12-20T16:28:25.163Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Oblique base and two characters",
+      "description": "Oblique view toward a lit face with a narrower shaded side. Project 1999 gameplay at approximately 3:29.80.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 2
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 13
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 14
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 16
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 17
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 28
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 29
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 30
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 31
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 32
+    },
+    {
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "term": 33
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 9,
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 3:29.80 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=209s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "Oblique view toward a lit face with a narrower shaded side. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 8,
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:02.934Z",
+      "value": "keep",
+      "reason": "The hard change of plane at the corner and the recessed-looking border are easy to compare against two figures. Perspective limits size estimates.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 21,
+      "asset": "3de2f7df-a482-4c13-855b-9d569682b024",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:25.163Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "asset": {
+    "id": "d47fd212-0d33-45e9-933e-48220ef1959f",
+    "kind": "reference",
+    "hash": "1beb739a12ee9c66f4559cb62827fd092bc56954a8770f04520c9e7b6f6ed9d5",
+    "path": "References/Library/1beb739a12ee9c66f4559cb62827fd092bc56954a8770f04520c9e7b6f6ed9d5.png",
+    "original": "Ypy5ci6UCK8-g985-30.png",
+    "width": 1136,
+    "height": 390,
+    "bytes": 598148,
+    "created": "2026-12-20T16:23:03.038Z",
+    "updated": "2026-12-20T16:28:18.112Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Daylight · Return pass along the winding path",
+      "description": "Second pass following the path between supports with a tree at right. Project 1999 gameplay at approximately 16:25.30.",
+      "notes": "Batch gfay-spires-02. Captured from 1280 × 720 player. Crop x,y,w,h = 64,0,1136,390. No retouching or relighting. Daylight judged visually, game clock unknown. Character and some HUD elements visible."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 2
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 5
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 8
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 13
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 14
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 16
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 17
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 20
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 24
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 26
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 31
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 32
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 33
+    },
+    {
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "term": 36
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 13,
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "details": {
+        "origin": "Project 1999 EverQuest Guide \"Greater Faydark\" · 16:25.30 (approx.)",
+        "url": "https://www.youtube.com/watch?v=Ypy5ci6UCK8&t=985s",
+        "sourceType": "Gameplay video frame",
+        "creator": "Daelyn75 Games",
+        "client": "EverQuest · Project 1999",
+        "location": "Greater Faydark · Wizard Spires",
+        "view": "Second pass following the path between supports with a tree at right. Compass direction unverified.",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "Daelyn75 Games · YouTube · published 2020-11-24. In-game capture date unknown."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 12,
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "stream": "ai",
+      "reviewer": "Codex · visual review",
+      "time": "2026-12-20T16:23:03.044Z",
+      "value": "keep",
+      "reason": "Clear relationship between the road bend and the flanking stonework. The lighting varies across the faces, so avoid sampling a single base color.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study · direction undecided"
+    },
+    {
+      "id": 17,
+      "asset": "d47fd212-0d33-45e9-933e-48220ef1959f",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-20T16:28:18.112Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

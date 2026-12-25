@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "2cefaf08-602a-4474-bae0-756a1c197853",
+    "kind": "reference",
+    "hash": "8e005ed88e9d840a32b3c622875a28f92f5ae129d7b037003abc4130da704be8",
+    "path": "References/Library/8e005ed88e9d840a32b3c622875a28f92f5ae129d7b037003abc4130da704be8.jpeg",
+    "original": "20261221130917_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 731754,
+    "created": "2026-12-21T23:01:25.275Z",
+    "updated": "2026-12-22T17:38:12.256Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Felwithe gate straight on",
+      "notes": "User capture 20261221130917_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 10
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 14
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 16
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 33
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 54
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 55
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 62
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 65
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 68
+    },
+    {
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "term": 69
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 33,
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "details": {
+        "origin": "Personal capture - 20261221130917_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Felwithe gate straight on",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 54,
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.280Z",
+      "value": "keep",
+      "reason": "Balanced frontal view shows the arch proportions, guards, paired flames and transition from wall to embankment.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 123,
+      "asset": "2cefaf08-602a-4474-bae0-756a1c197853",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:38:12.256Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

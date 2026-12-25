@@ -14,4 +14,4 @@ Start with [progress](Documentation/Project/Progress.md), [vision](Documentation
 | Game | Reserved for the Unreal project |
 | Tools | [Art Library](Tools/ArtLibrary/README.md) and pipeline utilities |
 
-Git LFS tracks PNG and JPG files under ConceptArt. Check file sizes and usage rights before staging media.
+Git LFS tracks concept studies and managed Art Library originals in this private repository. Run `git lfs pull` before the [first Art Library launch](Tools/ArtLibrary/README.md#private-catalog). Keep third-party originals out of public copies, including Git history.

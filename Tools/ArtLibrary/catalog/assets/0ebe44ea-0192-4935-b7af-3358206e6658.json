@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "0ebe44ea-0192-4935-b7af-3358206e6658",
+    "kind": "reference",
+    "hash": "17b2ae36f6973030f6924e3b276d8ffdcef9a18f53ca5e476a0c9f7b45e0f3c3",
+    "path": "References/Library/17b2ae36f6973030f6924e3b276d8ffdcef9a18f53ca5e476a0c9f7b45e0f3c3.jpeg",
+    "original": "20261221131148_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 533554,
+    "created": "2026-12-21T23:01:25.514Z",
+    "updated": "2026-12-22T17:37:50.367Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Lift assembly under the platform",
+      "notes": "User capture 20261221131148_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 3
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 5
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 14
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 16
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 33
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 54
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 55
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 70
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 71
+    },
+    {
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "term": 75
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 42,
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "details": {
+        "origin": "Personal capture - 20261221131148_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Lift assembly under the platform",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 63,
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.519Z",
+      "value": "keep",
+      "reason": "Shows the relation between ground access, trunk collar and upper deck. The lift edge is cropped.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 114,
+      "asset": "0ebe44ea-0192-4935-b7af-3358206e6658",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:50.367Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

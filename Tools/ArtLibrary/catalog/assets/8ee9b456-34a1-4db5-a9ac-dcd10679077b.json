@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+    "kind": "reference",
+    "hash": "8048017c35a5cebae8eb2def72998f699562fc2da04f0939e5f7d0be191125ff",
+    "path": "References/Library/8048017c35a5cebae8eb2def72998f699562fc2da04f0939e5f7d0be191125ff.jpeg",
+    "original": "20261221131404_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 510540,
+    "created": "2026-12-21T23:01:25.821Z",
+    "updated": "2026-12-22T17:37:24.616Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Stone circle and red marking",
+      "notes": "User capture 20261221131404_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 5
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 9
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 14
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 16
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 33
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 54
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 55
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 81
+    },
+    {
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "term": 82
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 54,
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "details": {
+        "origin": "Personal capture - 20261221131404_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Stone circle and red marking",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 75,
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.825Z",
+      "value": "keep",
+      "reason": "The wide view shows the group silhouette, relative stone heights and red marking against the forest.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 102,
+      "asset": "8ee9b456-34a1-4db5-a9ac-dcd10679077b",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:24.616Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

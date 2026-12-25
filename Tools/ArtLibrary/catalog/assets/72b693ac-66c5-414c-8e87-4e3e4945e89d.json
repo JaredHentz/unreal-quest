@@ -1,0 +1,105 @@
+{
+  "asset": {
+    "id": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+    "kind": "reference",
+    "hash": "8eb2b90df5132993f2d2451c03b4ea99f73fdf023cc406ab1f03c16cac8cefd2",
+    "path": "References/Library/8eb2b90df5132993f2d2451c03b4ea99f73fdf023cc406ab1f03c16cac8cefd2.jpeg",
+    "original": "20261221131211_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 705616,
+    "created": "2026-12-21T23:01:25.595Z",
+    "updated": "2026-12-22T17:37:42.400Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Elevated landing at deck level",
+      "notes": "User capture 20261221131211_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 3
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 14
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 16
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 33
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 54
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 55
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 62
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 70
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 71
+    },
+    {
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "term": 75
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 45,
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "details": {
+        "origin": "Personal capture - 20261221131211_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Elevated landing at deck level",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 66,
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.599Z",
+      "value": "keep",
+      "reason": "Shows the landing edge, corner fittings and platform transition against standing figures. Labels overlap some details.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 111,
+      "asset": "72b693ac-66c5-414c-8e87-4e3e4945e89d",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:42.400Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

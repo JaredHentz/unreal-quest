@@ -1,0 +1,97 @@
+{
+  "asset": {
+    "id": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+    "kind": "reference",
+    "hash": "784f11b879550dd3bd64ade530d5e6e8ca8536e535e08a0fe85b3572319783fb",
+    "path": "References/Library/784f11b879550dd3bd64ade530d5e6e8ca8536e535e08a0fe85b3572319783fb.jpeg",
+    "original": "20261221131332_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 529685,
+    "created": "2026-12-21T23:01:25.749Z",
+    "updated": "2026-12-22T17:37:30.391Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "To the Faydark sign",
+      "notes": "User capture 20261221131332_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 3
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 14
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 16
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 33
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 54
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 55
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 70
+    },
+    {
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "term": 80
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 51,
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "details": {
+        "origin": "Personal capture - 20261221131332_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "To the Faydark sign",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 72,
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.754Z",
+      "value": "keep",
+      "reason": "Readable wording and a clear view of the ornamental border, post and deck mounting make this a strong prop reference.",
+      "score": 5,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 105,
+      "asset": "4bda4e7c-11fd-4445-8f14-be0a02fa092c",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:30.391Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

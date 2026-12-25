@@ -1,0 +1,101 @@
+{
+  "asset": {
+    "id": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+    "kind": "reference",
+    "hash": "41afcf72412121f4a4b905d3835be7929d92e1663fcb94e952878e87bb006671",
+    "path": "References/Library/41afcf72412121f4a4b905d3835be7929d92e1663fcb94e952878e87bb006671.jpeg",
+    "original": "20261221131313_1.jpg",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 440076,
+    "created": "2026-12-21T23:01:25.723Z",
+    "updated": "2026-12-22T17:37:31.973Z",
+    "meta": {
+      "authenticity": "Original game",
+      "title": "Bank counter and interior trim",
+      "notes": "User capture 20261221131313_1.jpg. Lighting classified visually. Exact client version, in-game time and compass bearing unverified."
+    },
+    "purged": null
+  },
+  "links": [
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 3
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 14
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 16
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 33
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 54
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 55
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 70
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 78
+    },
+    {
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "term": 79
+    }
+  ],
+  "inputs": [],
+  "sources": [
+    {
+      "id": 50,
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "details": {
+        "origin": "Personal capture - 20261221131313_1.jpg",
+        "sourceType": "Gameplay screenshot",
+        "creator": "Project owner",
+        "client": "EverQuest",
+        "location": "Greater Faydark",
+        "view": "Bank counter and interior trim",
+        "rights": "Unknown. Local study only. No redistribution clearance.",
+        "attribution": "EverQuest screenshot captured by the project owner."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 71,
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "stream": "ai",
+      "reviewer": "Codex - visual review",
+      "time": "2026-12-21T23:01:25.728Z",
+      "value": "keep",
+      "reason": "Distinct view of the counter panel, warm wall borders and room depth. Enlarged textures are soft and names remain visible.",
+      "score": 4,
+      "rubric": "reference",
+      "targetStyle": "Unreal environment study - direction undecided"
+    },
+    {
+      "id": 106,
+      "asset": "56831326-64f3-42e5-b372-e9ed1f21ba1f",
+      "stream": "human",
+      "reviewer": "Local curator",
+      "time": "2026-12-22T17:37:31.973Z",
+      "value": "approved",
+      "reason": "",
+      "score": null,
+      "rubric": null,
+      "targetStyle": null
+    }
+  ]
+}

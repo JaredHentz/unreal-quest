@@ -33,6 +33,25 @@ function fields(data: Body, keys: string[]) {
     }
   return out;
 }
+export function indexAsset(
+  store: Store,
+  id: string,
+  original: string,
+  meta: Fields,
+) {
+  store.run("DELETE FROM search WHERE id=?", id);
+  const sources = store.all(
+    "SELECT details FROM sources WHERE asset=? ORDER BY id",
+    id,
+  );
+  store.run(
+    "INSERT INTO search VALUES(?,?)",
+    id,
+    [original, ...Object.values(meta), ...sources.map((s) => s.details)].join(
+      " ",
+    ),
+  );
+}
 export function library(store: Store) {
   const { all, one, run, root, cache, transaction } = store;
   function current(id: string) {
@@ -236,18 +255,7 @@ export function library(store: Store) {
       now(),
       id,
     );
-    run("DELETE FROM search WHERE id=?", id);
-    run(
-      "INSERT INTO search VALUES(?,?)",
-      id,
-      [
-        a.original,
-        ...Object.values(meta),
-        ...all("SELECT details FROM sources WHERE asset=?", id).map(
-          (s) => s.details,
-        ),
-      ].join(" "),
-    );
+    indexAsset(store, id, a.original, meta);
   }
   function event(id: string, b: Body, ai: boolean) {
     const row = current(id),
